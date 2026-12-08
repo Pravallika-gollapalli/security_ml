@@ -1,3 +1,7 @@
-pyhton-dataenv
+python-dataenv
 pandas
 numpy
+pymango
+certifi
+
+-e .
