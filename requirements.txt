@@ -1,0 +1,3 @@
+pyhton-dataenv
+pandas
+numpy
