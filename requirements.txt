@@ -4,4 +4,4 @@ numpy
 pymango
 certifi
 
--e .
+## -e .
