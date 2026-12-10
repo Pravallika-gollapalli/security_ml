@@ -1,7 +1,9 @@
-python-dataenv
+python-dotenv
 pandas
 numpy
-pymango
+
 certifi
+pymongo
+
 
 ## -e .
