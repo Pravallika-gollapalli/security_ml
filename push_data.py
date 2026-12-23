@@ -11,7 +11,7 @@ import certifi
 import pandas as pd
 import pymongo
 
-from networksecurity.exception.exeception import NetworkSecurityException
+from networksecurity.exception.exception import NetworkSecurityException
 
 ca = certifi.where()
 

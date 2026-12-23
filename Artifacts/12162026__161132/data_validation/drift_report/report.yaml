@@ -1,0 +1,93 @@
+Abnormal_URL:
+  drift_status: false
+  p_value: 1.0
+DNSRecord:
+  drift_status: false
+  p_value: 1.0
+Domain_registeration_length:
+  drift_status: false
+  p_value: 0.4685502464104989
+Favicon:
+  drift_status: false
+  p_value: 0.9724899562776406
+Google_Index:
+  drift_status: false
+  p_value: 1.0
+HTTPS_token:
+  drift_status: false
+  p_value: 1.0
+Iframe:
+  drift_status: false
+  p_value: 1.0
+Links_in_tags:
+  drift_status: false
+  p_value: 0.40801116227337064
+Links_pointing_to_page:
+  drift_status: false
+  p_value: 0.9874829044486563
+Page_Rank:
+  drift_status: false
+  p_value: 1.0
+Prefix_Suffix:
+  drift_status: false
+  p_value: 1.0
+Redirect:
+  drift_status: false
+  p_value: 0.9999983240636093
+Request_URL:
+  drift_status: false
+  p_value: 0.22432581039059962
+Result:
+  drift_status: false
+  p_value: 0.9999999999999661
+RightClick:
+  drift_status: false
+  p_value: 1.0
+SFH:
+  drift_status: false
+  p_value: 0.9608720669231561
+SSLfinal_State:
+  drift_status: false
+  p_value: 0.9999999448649053
+Shortining_Service:
+  drift_status: false
+  p_value: 1.0
+Statistical_report:
+  drift_status: false
+  p_value: 0.9983122730303216
+Submitting_to_email:
+  drift_status: false
+  p_value: 0.9976765190599375
+URL_Length:
+  drift_status: false
+  p_value: 0.9999998276851227
+URL_of_Anchor:
+  drift_status: false
+  p_value: 0.9976765190599378
+age_of_domain:
+  drift_status: false
+  p_value: 0.9999999995242794
+double_slash_redirecting:
+  drift_status: false
+  p_value: 1.0
+having_At_Symbol:
+  drift_status: false
+  p_value: 0.7959493405929947
+having_IP_Address:
+  drift_status: false
+  p_value: 1.0
+having_Sub_Domain:
+  drift_status: false
+  p_value: 0.6843099948886673
+on_mouseover:
+  drift_status: false
+  p_value: 0.9999999998526161
+popUpWidnow:
+  drift_status: false
+  p_value: 0.9866062022475325
+port:
+  drift_status: false
+  p_value: 1.0
+web_traffic:
+  drift_status: false
+  p_value: 0.9570634640071248

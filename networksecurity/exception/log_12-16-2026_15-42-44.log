@@ -1,0 +1,11 @@
+2026-12-16 15:42:52,557 - DEBUG - Starting new HTTPS connection (1): config.mlflow-telemetry.io:443
+2026-12-16 15:42:53,719 - DEBUG - https://config.mlflow-telemetry.io:443 "GET /3.18.1.json HTTP/1.1" 200 308
+2026-12-16 15:42:54,503 - DEBUG - Popen(['git', 'version'], cwd=c:\Users\Pravallikaa\OneDrive\Desktop\Networksecurity, stdin=None, shell=False, universal_newlines=False)
+2026-12-16 15:42:54,585 - DEBUG - Popen(['git', 'version'], cwd=c:\Users\Pravallikaa\OneDrive\Desktop\Networksecurity, stdin=None, shell=False, universal_newlines=False)
+2026-12-16 15:42:54,660 - DEBUG - sys.platform='win32', git_executable='git'
+2026-12-16 15:42:54,661 - DEBUG - sys.platform='win32', git_executable='git'
+2026-12-16 15:42:54,661 - DEBUG - sys.platform='win32', git_executable='git'
+2026-12-16 15:42:54,756 - DEBUG - Starting new HTTPS connection (1): api.mlflow-telemetry.io:443
+2026-12-16 15:42:57,306 - DEBUG - https://api.mlflow-telemetry.io:443 "POST /log HTTP/1.1" 200 30
+2026-12-16 15:43:05,384 - DEBUG - Starting new HTTPS connection (1): api.mlflow-telemetry.io:443
+2026-12-16 15:43:06,916 - DEBUG - https://api.mlflow-telemetry.io:443 "POST /log HTTP/1.1" 200 30

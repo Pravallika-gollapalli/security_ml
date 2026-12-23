@@ -1,0 +1,24 @@
+artifact_path: file:///C:/Users/Pravallikaa/OneDrive/Desktop/Networksecurity/mlartifacts/models/m-b712a8abf0304970b123aa6307feb3a3/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.1
+model_id: m-b712a8abf0304970b123aa6307feb3a3
+model_size_bytes: 7128943
+model_uuid: m-b712a8abf0304970b123aa6307feb3a3
+prompts: null
+run_id: 2676fd52760e4d0696f6bac88e6971af
+utc_time_created: '2026-12-22 10:38:48.962135'
